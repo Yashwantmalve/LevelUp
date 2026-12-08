@@ -1,0 +1,435 @@
+
+.focus-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.focus-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.focus-header h1 {
+  font-size: 34px;
+  margin: 10px 0;
+}
+
+.focus-header p,
+.focus-muted {
+  color: #94A3B8;
+  line-height: 1.6;
+}
+
+.focus-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.focus-stat,
+.focus-card {
+  background: #1B2038;
+  border: 1px solid #334155;
+  border-radius: 15px;
+  padding: 24px;
+}
+
+.focus-stat p {
+  color: #94A3B8;
+  margin: 14px 0 8px;
+  font-size: 14px;
+}
+
+.focus-stat h2 {
+  font-size: 27px;
+}
+
+.focus-main-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 22px;
+}
+
+.focus-card h2 {
+  font-size: 21px;
+}
+
+.focus-timer-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.focus-modes {
+  display: flex;
+  justify-content: center;
+  gap: 7px;
+  padding: 6px;
+  background: #0B1020;
+  border-radius: 10px;
+  width: 100%;
+}
+
+.focus-modes button {
+  flex: 1;
+  padding: 11px 8px;
+  border: none;
+  border-radius: 7px;
+  background: transparent;
+  color: #94A3B8;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.focus-modes button.active {
+  background: var(--levelup-accent, #8B5CF6);
+  color: white;
+}
+
+.focus-clock {
+  position: relative;
+  width: 100%;
+  max-width: 310px;
+  margin: 28px auto;
+  aspect-ratio: 1;
+}
+
+.focus-clock svg {
+  width: 100%;
+  height: 100%;
+}
+
+.focus-ring {
+  transition: stroke-dashoffset 0.3s linear;
+}
+
+.focus-clock-content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.focus-clock-content p {
+  color: #A78BFA;
+  text-transform: uppercase;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.focus-clock-content h2 {
+  font-size: clamp(42px, 5vw, 60px);
+  font-weight: 700;
+  margin: 12px 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.focus-clock-content span {
+  font-size: 13px;
+  color: #94A3B8;
+}
+
+.focus-controls {
+  display: flex;
+  gap: 12px;
+}
+
+.focus-primary,
+.focus-reset {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border: none;
+  border-radius: 9px;
+  padding: 14px 22px;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.focus-primary {
+  background: var(--levelup-accent, #8B5CF6);
+  min-width: 165px;
+}
+
+.focus-reset {
+  background: #334155;
+}
+
+.focus-primary:hover,
+.focus-reset:hover {
+  opacity: 0.85;
+}
+
+.focus-timer-tip {
+  color: #94A3B8;
+  font-size: 13px;
+  text-align: center;
+  margin-top: 24px;
+  line-height: 1.6;
+}
+
+.focus-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-top: 21px;
+  color: #b7bbd0;
+  font-size: 14px;
+}
+
+.focus-field input,
+.focus-field select {
+  width: 100%;
+  padding: 12px;
+  background: #0B1020;
+  color: #e2e8f0;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  font: inherit;
+  outline: none;
+}
+
+.focus-field input:focus,
+.focus-field select:focus {
+  border-color: var(--levelup-accent, #8B5CF6);
+}
+
+.focus-field input:disabled,
+.focus-field select:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.focus-duration-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.focus-duration-options button {
+  background: #0B1020;
+  border: 1px solid #334155;
+  border-radius: 7px;
+  color: #94A3B8;
+  padding: 9px 13px;
+  cursor: pointer;
+}
+
+.focus-duration-options button.active {
+  color: #A78BFA;
+  border-color: var(--levelup-accent, #8B5CF6);
+}
+
+.focus-duration-options button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.focus-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  background: #24203d;
+  border-radius: 10px;
+  color: #A78BFA;
+  margin-top: 24px;
+}
+
+.focus-info svg {
+  flex-shrink: 0;
+}
+
+.focus-info p {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.focus-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.focus-section-heading p {
+  margin-top: 7px;
+}
+
+.focus-week-total {
+  color: #A78BFA;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.focus-chart {
+  width: 100%;
+  min-width: 0;
+}
+
+.focus-empty {
+  padding: 40px 15px;
+  text-align: center;
+  color: #94A3B8;
+}
+
+.focus-empty svg {
+  color: #A78BFA;
+  margin-bottom: 15px;
+}
+
+.focus-empty h3 {
+  margin-bottom: 10px;
+}
+
+.focus-empty p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.focus-table-wrapper {
+  overflow-x: auto;
+}
+
+.focus-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+}
+
+.focus-table th,
+.focus-table td {
+  padding: 15px 12px;
+  text-align: left;
+  border-bottom: 1px solid #334155;
+  font-size: 14px;
+}
+
+.focus-table th {
+  color: #94A3B8;
+  font-weight: 500;
+}
+
+.focus-completed {
+  display: inline-block;
+  background: #15382e;
+  color: #34d399;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 12px;
+}
+
+.focus-notification {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 17px;
+  background: #15382e;
+  border: 1px solid #4c1d95;
+  border-radius: 10px;
+  color: #34d399;
+}
+
+.focus-notification span {
+  flex: 1;
+}
+
+.focus-notification button {
+  background: transparent;
+  border: none;
+  color: #34d399;
+  cursor: pointer;
+}
+
+.focus-footer {
+  text-align: center;
+  color: #94A3B8;
+  font-size: 13px;
+  padding: 15px;
+}
+
+/* Light theme */
+
+[data-theme="light"] .focus-card,
+[data-theme="light"] .focus-stat {
+  background: #ffffff;
+  border-color: #dbe2ea;
+  color: #1e293b;
+}
+
+[data-theme="light"] .focus-field input,
+[data-theme="light"] .focus-field select,
+[data-theme="light"] .focus-modes,
+[data-theme="light"] .focus-duration-options button {
+  background: #f1f5f9;
+  color: #334155;
+  border-color: #cbd5e1;
+}
+
+[data-theme="light"] .focus-modes button.active {
+  color: white;
+}
+
+[data-theme="light"] .focus-field {
+  color: #475569;
+}
+
+[data-theme="light"] .focus-table th,
+[data-theme="light"] .focus-table td {
+  border-color: #e2e8f0;
+}
+
+/* Responsive design */
+
+@media (max-width: 1050px) {
+  .focus-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .focus-main-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .focus-stat,
+  .focus-card {
+    padding: 16px;
+  }
+
+  .focus-stats {
+    gap: 12px;
+  }
+
+  .focus-stat h2 {
+    font-size: 21px;
+  }
+
+  .focus-header h1 {
+    font-size: 28px;
+  }
+
+  .focus-clock {
+    max-width: 260px;
+  }
+
+  .focus-modes button {
+    font-size: 11px;
+  }
+
+  .focus-section-heading {
+    flex-wrap: wrap;
+  }
+}

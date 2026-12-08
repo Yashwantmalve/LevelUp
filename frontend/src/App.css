@@ -1,0 +1,419 @@
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 250px;
+  background: #1B2038;
+  border-right: 1px solid #25283c;
+  padding: 28px 20px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #A78BFA;
+}
+
+.logo h2 {
+  font-size: 28px;
+  color: white;
+}
+
+.tagline {
+  font-size: 12px;
+  color: #94A3B8;
+  margin: 10px 0 35px;
+}
+
+nav {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 14px;
+  background: transparent;
+  border: none;
+  border-radius: 9px;
+  color: #94A3B8;
+  text-align: left;
+  font-size: 14px;
+}
+
+.nav-item.active {
+  background: #282044;
+  color: #b69aff;
+}
+
+.nav-item:disabled {
+  opacity: 0.65;
+  cursor: default;
+}
+
+.sidebar-level {
+  margin-top: auto;
+  background: #1B2038;
+  border: 1px solid #334155;
+  padding: 20px;
+  border-radius: 14px;
+  color: #A78BFA;
+}
+
+.sidebar-level h3 {
+  margin: 10px 0;
+  color: white;
+}
+
+.sidebar-level p,
+.sidebar-level small {
+  color: #94A3B8;
+}
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+  padding: 35px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.eyebrow {
+  color: #A78BFA !important;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.header h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.header p {
+  color: #94A3B8;
+}
+
+.date-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  color: #b7bbd0;
+  font-size: 13px;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(120deg, #4c1d95, #1e1b4b);
+  padding: 32px;
+  border-radius: 18px;
+  margin-bottom: 25px;
+  gap: 15px;
+}
+
+.hero p {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #d8c8ff;
+}
+
+.hero h2 {
+  font-size: 32px;
+  margin: 10px 0;
+}
+
+.hero span {
+  color: #ddd6fe;
+  font-size: 14px;
+}
+
+.hero svg {
+  color: #c4b5fd;
+  flex-shrink: 0;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.stat-card {
+  background: #1B2038;
+  border: 1px solid #334155;
+  border-radius: 14px;
+  padding: 22px;
+}
+
+.stat-card p {
+  color: #94A3B8;
+  font-size: 13px;
+  margin: 15px 0 10px;
+}
+
+.stat-card h2 {
+  font-size: 27px;
+  margin-bottom: 10px;
+}
+
+.stat-card small {
+  font-size: 12px;
+  color: #94A3B8;
+}
+
+.purple { color: #A78BFA; }
+.green { color: #34d399; }
+.yellow { color: #FBBF24; }
+.orange { color: #FB923C; }
+
+.progress-track {
+  height: 7px;
+  background: #334155;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 12px 0;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #8B5CF6, #A78BFA);
+  border-radius: 20px;
+  transition: width 0.4s ease;
+}
+
+.task-panel {
+  background: #1B2038;
+  border: 1px solid #334155;
+  border-radius: 16px;
+  padding: 25px;
+}
+
+.panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.panel-header p {
+  color: #94A3B8;
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+.task-count {
+  background: #282044;
+  color: #c4b5fd;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.task-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.task-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 15px;
+  background: #0B1020;
+  border: 1px solid #34384f;
+  border-radius: 9px;
+  color: white;
+  outline: none;
+}
+
+.task-form input:focus {
+  border-color: #A78BFA;
+}
+
+.task-form button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #8B5CF6;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 9px;
+}
+
+.task-form button:hover {
+  background: #16a34a;
+}
+
+.task-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 8px;
+  border-bottom: 1px solid #334155;
+}
+
+.task-row input {
+  width: 19px;
+  height: 19px;
+  accent-color: #8B5CF6;
+  cursor: pointer;
+}
+
+.task-title {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+.task-row.completed .task-title {
+  text-decoration: line-through;
+  color: #777c94;
+}
+
+.task-xp {
+  color: #A78BFA;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.delete-btn {
+  background: transparent;
+  color: #94A3B8;
+  border: none;
+  padding: 6px;
+}
+
+.delete-btn:hover {
+  color: #EF4444;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 35px 10px;
+  color: #94A3B8;
+}
+
+.empty-state svg {
+  color: #A78BFA;
+  margin-bottom: 12px;
+}
+
+.empty-state h3 {
+  color: #ddd6fe;
+  margin-bottom: 10px;
+}
+
+.empty-state p {
+  font-size: 13px;
+}
+
+footer {
+  text-align: center;
+  color: #777c94;
+  font-size: 12px;
+  padding: 30px 0 0;
+}
+
+@media (max-width: 1100px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .app {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .sidebar nav {
+    display: none;
+  }
+
+  .sidebar-level {
+    display: none;
+  }
+
+  .tagline {
+    margin-bottom: 0;
+  }
+
+  .main-content {
+    padding: 18px;
+  }
+
+  .hero {
+    padding: 22px;
+  }
+
+  .hero h2 {
+    font-size: 24px;
+  }
+
+  .hero svg {
+    width: 45px;
+  }
+
+  .stats-grid {
+    gap: 10px;
+  }
+
+  .stat-card {
+    padding: 15px;
+  }
+
+  .stat-card h2 {
+    font-size: 21px;
+  }
+
+  .task-panel {
+    padding: 16px;
+  }
+
+  .task-form {
+    flex-direction: column;
+  }
+}
+@media (max-width: 700px) {
+  .sidebar nav {
+    display: flex;
+    flex-direction: row;
+    overflow-x: auto;
+    margin-top: 15px;
+  }
+
+  .nav-item {
+    white-space: nowrap;
+  }
+}

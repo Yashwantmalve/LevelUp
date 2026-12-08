@@ -1,0 +1,290 @@
+
+.weekly-planner {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.planner-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.planner-heading h1 {
+  font-size: 32px;
+  margin: 10px 0;
+}
+
+.planner-heading p {
+  color: #94A3B8;
+}
+
+.plan-status {
+  padding: 9px 16px;
+  border-radius: 8px;
+  background: #332b19;
+  color: #FBBF24;
+  font-size: 13px;
+}
+
+.plan-status.submitted {
+  background: #12382e;
+  color: #34d399;
+}
+
+.planner-reminder {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: linear-gradient(120deg, #4c1d95, #1e1b4b);
+  padding: 25px;
+  border-radius: 15px;
+}
+
+.planner-reminder p {
+  color: #ddd6fe;
+  font-size: 14px;
+  margin-top: 7px;
+}
+
+.week-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.week-navigation button {
+  background: #1B2038;
+  border: 1px solid #334155;
+  color: #A78BFA;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.week-navigation p {
+  color: #94A3B8;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+.week-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.day-card {
+  background: #1B2038;
+  border: 1px solid #334155;
+  color: white;
+  padding: 22px 8px;
+  border-radius: 13px;
+  transition: 0.2s;
+}
+
+.day-card:hover {
+  border-color: #A78BFA;
+}
+
+.day-card.selected {
+  background: #8B5CF6;
+  border-color: #A78BFA;
+}
+
+.day-card span {
+  font-size: 13px;
+}
+
+.day-card h3 {
+  margin: 12px 0;
+  font-size: 18px;
+}
+
+.day-card small {
+  color: #c4b5fd;
+}
+
+.planner-panel {
+  background: #1B2038;
+  border: 1px solid #334155;
+  border-radius: 15px;
+  padding: 25px;
+}
+
+.planner-form {
+  display: flex;
+  align-items: end;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin: 25px 0;
+}
+
+.planner-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.planner-field:first-child {
+  flex: 1;
+  min-width: 180px;
+}
+
+.planner-field label {
+  color: #94A3B8;
+  font-size: 13px;
+}
+
+.planner-field input,
+.planner-field select {
+  padding: 12px;
+  background: #0B1020;
+  border: 1px solid #34384f;
+  border-radius: 8px;
+  color: white;
+  font: inherit;
+  color-scheme: dark;
+}
+
+.planner-primary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #8B5CF6;
+  color: white;
+  border: none;
+  padding: 13px 18px;
+  border-radius: 8px;
+}
+
+.planner-empty {
+  text-align: center;
+  color: #94A3B8;
+  padding: 25px;
+}
+
+.scheduled-task {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 0;
+  border-bottom: 1px solid #334155;
+}
+
+.scheduled-task input {
+  accent-color: #8B5CF6;
+  width: 18px;
+  height: 18px;
+}
+
+.scheduled-time {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #A78BFA;
+  font-size: 13px;
+}
+
+.scheduled-title {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+.scheduled-title.finished {
+  text-decoration: line-through;
+  color: #777c94;
+}
+
+.scheduled-task button {
+  border: none;
+  background: transparent;
+  color: #94A3B8;
+}
+
+.scheduled-task button:hover {
+  color: #A78BFA;
+}
+
+.priority {
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.priority.high {
+  background: #44232b;
+  color: #EF4444;
+}
+
+.priority.medium {
+  background: #3d321c;
+  color: #FBBF24;
+}
+
+.priority.low {
+  background: #15382e;
+  color: #34d399;
+}
+
+.weekly-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.weekly-summary > div {
+  background: #0B1020;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.weekly-summary p {
+  color: #94A3B8;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.submit-week {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  background: #059669;
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 9px;
+  margin-top: 20px;
+}
+
+.submit-week:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.submission-message {
+  color: #34d399;
+  text-align: center;
+  font-size: 13px;
+  margin-top: 15px;
+}
+
+@media (max-width: 800px) {
+  .week-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .weekly-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .scheduled-task {
+    flex-wrap: wrap;
+  }
+}

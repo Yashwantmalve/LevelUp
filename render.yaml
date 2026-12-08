@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: levelup-yashwantmalve-static
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm ci && npm run build
+    staticPublishPath: ./dist
+    autoDeployTrigger: commit
+    routes:
+      # Let React Router handle direct visits and refreshes on application routes.
+      - type: rewrite
+        source: /*
+        destination: /index.html

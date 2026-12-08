@@ -1,0 +1,62 @@
+.mobile-header, .menu-backdrop { display: none; }
+body { min-width: 0; }
+.app, .main-content, .main-content > div { min-width: 0; }
+img, svg, canvas { max-width: 100%; }
+input, select, textarea { max-width: 100%; min-width: 0; }
+button { touch-action: manipulation; }
+.main-content { padding: clamp(20px, 2.6vw, 48px); }
+@media (min-width: 1800px) { .main-content { max-width: 1800px; } .sidebar { min-height: 100vh; } }
+@media (max-width: 900px) {
+  .app { display: block; }
+  .mobile-header { display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 40; padding: 12px 16px; background: #1B2038; border-bottom: 1px solid #334155; }
+  .mobile-header .logo h2 { font-size: 22px; }
+  .menu-toggle { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid #475569; border-radius: 10px; background: #0B1020; color: #F8FAFC; }
+  .menu-backdrop { display: block; position: fixed; inset: 0; z-index: 49; border: 0; background: #020617b8; }
+  .sidebar { position: fixed; z-index: 50; top: 0; bottom: 0; left: 0; width: min(290px, 85vw); padding: 24px 18px; overflow-y: auto; transform: translateX(-105%); visibility: hidden; transition: transform .25s ease, visibility .25s; box-shadow: 12px 0 35px #0006; }
+  .sidebar.sidebar-open { transform: translateX(0); visibility: visible; }
+  .sidebar nav { display: flex; flex-direction: column; overflow: visible; margin-top: 0; }
+  .sidebar .sidebar-level { display: block; margin-top: 24px; }
+  .sidebar .tagline { margin: 10px 0 25px; }
+  .nav-item { min-height: 44px; white-space: normal; }
+}
+@media (max-width: 700px) {
+  .main-content { padding: 20px 16px; }
+  .week-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 7px; }
+  .day-card { padding: 14px 3px; }
+  .day-card h3 { font-size: 14px; }
+  .planner-heading, .focus-header, .collection-heading, .settings-header, .mt-header { flex-wrap: wrap; }
+  .planner-form { display: grid; grid-template-columns: minmax(0, 1fr); }
+  .planner-field:first-child { min-width: 0; }
+  .planner-field input, .planner-field select { width: 100%; }
+  .scheduled-task { display: flex; flex-wrap: wrap; gap: 10px; }
+  .scheduled-title { flex: 1 1 45%; min-width: 0; }
+  .scheduled-task button, .mt-actions button { min-width: 44px; min-height: 44px; }
+  .weekly-summary { grid-template-columns: repeat(3, minmax(0,1fr)); gap: 7px; }
+  .weekly-summary > div { padding: 12px 8px; }
+  .weekly-summary p { overflow-wrap: anywhere; }
+  .focus-controls { flex-wrap: wrap; justify-content: center; width: 100%; }
+  .focus-primary { min-width: 0; }
+}
+@media (max-width: 1200px) {
+  .mt-table, .focus-table, .report-table { min-width: 0; width: 100%; }
+  .mt-table thead, .focus-table thead, .report-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .mt-table tbody, .focus-table tbody, .report-table tbody, .mt-table tr, .focus-table tr, .report-table tr { display: block; width: 100%; }
+  .mt-table tr, .focus-table tr, .report-table tr { margin-bottom: 12px; padding: 10px; border: 1px solid #334155; border-radius: 10px; }
+  .mt-table td, .focus-table td, .report-table td { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; padding: 8px; text-align: right; overflow-wrap: anywhere; }
+  .mt-table td::before, .focus-table td::before, .report-table td::before { flex: 0 0 auto; color: #94A3B8; font-size: 12px; font-weight: 600; text-align: left; }
+  .mt-table td:nth-child(1)::before { content: 'Done'; } .mt-table td:nth-child(2)::before { content: 'Task'; } .mt-table td:nth-child(3)::before { content: 'Category'; } .mt-table td:nth-child(4)::before { content: 'Date & time'; } .mt-table td:nth-child(5)::before { content: 'Priority'; } .mt-table td:nth-child(6)::before { content: 'Status'; } .mt-table td:nth-child(7)::before { content: 'XP'; } .mt-table td:nth-child(8)::before { content: 'Actions'; }
+  .focus-table td:nth-child(1)::before { content: 'Session'; } .focus-table td:nth-child(2)::before { content: 'Category'; } .focus-table td:nth-child(3)::before { content: 'Date'; } .focus-table td:nth-child(4)::before { content: 'Duration'; } .focus-table td:nth-child(5)::before { content: 'Status'; }
+  .report-table td:nth-child(1)::before { content: 'Date'; } .report-table td:nth-child(2)::before { content: 'Task'; } .report-table td:nth-child(3)::before { content: 'Time'; } .report-table td:nth-child(4)::before { content: 'Priority'; } .report-table td:nth-child(5)::before { content: 'Status'; }
+  .report-table td[colspan]::before { content: none; }
+}
+@media (max-width: 700px) {
+  .chart-container { height: 260px; }
+  button, select { min-height: 44px; }
+}
+@media (max-width: 380px) {
+  .week-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stats-grid, .report-stats, .focus-stats, .achievement-stats, .achievement-grid, .habit-stats, .mt-stats { grid-template-columns: 1fr; }
+  .weekly-summary { grid-template-columns: 1fr; }
+  .hero h2, .header h1 { font-size: 24px; }
+  .task-row { gap: 8px; }
+}
